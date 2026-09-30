@@ -1,0 +1,40 @@
+prefix: "<gradient:#4facfe:#00f2fe><bold>Locales</bold></gradient><dark_gray> <bold>|</bold> </dark_gray>"
+
+locale:
+  welcome: "%prefix%<gray>Willkommen <white>%player%</white>! Deine Sprache: <white>%name%</white>"
+  changed: "%prefix%<green>Deine Sprache ist jetzt <white>%name%</white>."
+
+gui:
+  language:
+    title: "<gradient:#4facfe:#00f2fe>Sprachauswahl</gradient>"
+    entry: "<white>%name%"
+    selected: "<green>✔ Aktuell ausgewählt"
+    click-to-select: "<yellow>Klicke, um diese Sprache zu wählen"
+
+cmd:
+  help:
+    - "%prefix%<dark_aqua>/language [Sprache] <dark_gray>- <gray>Öffnet die Sprachauswahl oder wechselt sofort <white>(Alias: /lang)"
+    - "%prefix%<dark_aqua>/lm gui <dark_gray>- <gray>Öffnet die Sprachauswahl <red>(Admin)"
+    - "%prefix%<dark_aqua>/lm set <language> <dark_gray>- <gray>Wechsle deine Sprache sofort <red>(Admin)"
+    - "%prefix%<dark_aqua>/lm list <dark_gray>- <gray>Zeige alle verfügbaren Sprachen <red>(Admin)"
+    - "%prefix%<dark_aqua>/lm reload <dark_gray>- <gray>Lädt alle Sprachdateien neu <red>(Admin)"
+    - "%prefix%<dark_aqua>/lm add <language> <dark_gray>- <gray>Erstellt eine neue Sprachdatei aus der Standardsprache <red>(Admin)"
+    - "%prefix%<dark_aqua>/lm remove <language> <dark_gray>- <gray>Löscht eine Sprachdatei <red>(Admin)"
+  no-permission: "%prefix%<red>Dazu hast du keine Berechtigung."
+  usage: "%prefix%<yellow>Nutzung: <white>%usage%</white>"
+  gui:
+    player-only: "%prefix%<red>Dieser Befehl öffnet ein klickbares GUI und funktioniert nur für Spieler."
+  set:
+    unknown: "%prefix%<red>Unbekannte Sprache <white>%language%</white>. Nutze <yellow>/lm list</yellow> für alle verfügbaren Sprachen."
+  reload:
+    success: "%prefix%<green><white>%files%</white> Datei(en) mit <white>%keys%</white> Texten in <white>%languages%</white> Sprache(n) neu geladen."
+  add:
+    success: "%prefix%<green><white>locales/%language%.yml</white> aus der Standardsprache erstellt - Live-Reload beobachtet die Datei bereits."
+    exists: "%prefix%<red><white>%language%.yml</white> konnte nicht erstellt werden - existiert bereits oder ungültiger Code (Format wie <yellow>fr_fr</yellow>)."
+  remove:
+    success: "%prefix%<green><white>locales/%language%.yml</white> gelöscht und neu geladen."
+    failed: "%prefix%<red><white>%language%.yml</white> konnte nicht gelöscht werden - die Datei fehlt, ist die Standard- oder die Fallsprache."
+  list:
+    header: "%prefix%<gray>Verfügbare Sprachen <dark_gray>(<white>%languages%</white>)<dark_gray>:</gray>"
+    entry: "<dark_gray> ▪ <white>%name% <dark_gray>(<gray>%language%</gray>)<gray> %marker%<hover:show_text:'<yellow>Klicken zum Wechseln'><click:run_command:'/lm set %language%'><dark_gray>[<white>wechseln</white><dark_gray>]</click></hover>"
+    current: "<green>✔ <dark_gray>(aktuell)"

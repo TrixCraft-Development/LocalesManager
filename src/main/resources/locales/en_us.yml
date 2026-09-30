@@ -1,0 +1,40 @@
+prefix: "<gradient:#4facfe:#00f2fe><bold>Locales</bold></gradient><dark_gray> <bold>|</bold> </dark_gray>"
+
+locale:
+  welcome: "%prefix%<gray>Welcome <white>%player%</white>! Your language: <white>%name%</white>"
+  changed: "%prefix%<green>Your language is now <white>%name%</white>."
+
+gui:
+  language:
+    title: "<gradient:#4facfe:#00f2fe>Language selection</gradient>"
+    entry: "<white>%name%"
+    selected: "<green>✔ Currently selected"
+    click-to-select: "<yellow>Click to switch to this language"
+
+cmd:
+  help:
+    - "%prefix%<dark_aqua>/language [language] <dark_gray>- <gray>Open the language selection GUI or switch instantly <white>(alias: /lang)"
+    - "%prefix%<dark_aqua>/lm gui <dark_gray>- <gray>Open the language selection GUI <red>(admin)"
+    - "%prefix%<dark_aqua>/lm set <language> <dark_gray>- <gray>Switch your language live <red>(admin)"
+    - "%prefix%<dark_aqua>/lm list <dark_gray>- <gray>List all available languages <red>(admin)"
+    - "%prefix%<dark_aqua>/lm reload <dark_gray>- <gray>Reload every locale file <red>(admin)"
+    - "%prefix%<dark_aqua>/lm add <language> <dark_gray>- <gray>Create a new locale file from the default <red>(admin)"
+    - "%prefix%<dark_aqua>/lm remove <language> <dark_gray>- <gray>Delete a locale file <red>(admin)"
+  no-permission: "%prefix%<red>You don't have permission to do that."
+  usage: "%prefix%<yellow>Usage: <white>%usage%</white>"
+  gui:
+    player-only: "%prefix%<red>That command opens a clickable GUI and only works for players."
+  set:
+    unknown: "%prefix%<red>Unknown language <white>%language%</white>. Use <yellow>/lm list</yellow> to see what's available."
+  reload:
+    success: "%prefix%<green>Reloaded <white>%files%</white> file(s) with <white>%keys%</white> keys across <white>%languages%</white> language(s)."
+  add:
+    success: "%prefix%<green>Created <white>locales/%language%.yml</white> from the default locale - live reload is already watching it."
+    exists: "%prefix%<red>Could not create <white>%language%.yml</white> - it already exists or the code is invalid (use a format like <yellow>fr_fr</yellow>)."
+  remove:
+    success: "%prefix%<green>Deleted <white>locales/%language%.yml</white> and reloaded."
+    failed: "%prefix%<red>Could not delete <white>%language%.yml</white> - the file is missing, is the default or is the fallback language."
+  list:
+    header: "%prefix%<gray>Available languages <dark_gray>(<white>%languages%</white>)<dark_gray>:</gray>"
+    entry: "<dark_gray> ▪ <white>%name% <dark_gray>(<gray>%language%</gray>)<gray> %marker%<hover:show_text:'<yellow>Click to switch'><click:run_command:'/lm set %language%'><dark_gray>[<white>switch</white><dark_gray>]</click></hover>"
+    current: "<green>✔ <dark_gray>(current)"

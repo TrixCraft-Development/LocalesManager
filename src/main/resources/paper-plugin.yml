@@ -1,0 +1,16 @@
+name: LocalesManager
+description: $description
+version: '${version}'
+
+main: de.nitrox.localesManager.LocalesManager
+loader: de.nitrox.localesManager.LocalesManagerLoader
+api-version: '26.2'
+load: STARTUP
+
+authors: [ Nitrox_XD ]
+
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false

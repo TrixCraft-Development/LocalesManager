@@ -1,0 +1,23 @@
+# LocalesManager configuration
+
+# Language used for players who never selected one (and for the console).
+default-language: en_us
+
+# Language used when a translation key is missing in the requested language.
+# The lookup chain is: player language -> default -> fallback.
+fallback-language: en_us
+
+# If a player has not chosen a language, use their client locale
+# (e.g. de_at) when a matching locale file exists.
+use-client-locale: true
+
+# Automatically reload locale files the moment they are edited on disk.
+auto-reload: true
+
+# Log every missing translation key once (per reload) to the console.
+log-missing-keys: true
+
+# Pretty display names for the GUI and /lm list. Keys are locale file names.
+language-names:
+  en_us: English
+  de_de: Deutsch

@@ -38,3 +38,17 @@ cmd:
     header: "%prefix%<gray>Available languages <dark_gray>(<white>%languages%</white>)<dark_gray>:</gray>"
     entry: "<dark_gray> ▪ <white>%name% <dark_gray>(<gray>%language%</gray>)<gray> %marker%<hover:show_text:'<yellow>Click to switch'><click:run_command:'/lm set %language%'><dark_gray>[<white>switch</white><dark_gray>]</click></hover>"
     current: "<green>✔ <dark_gray>(current)"
+
+deluxmenus:
+  gui:
+    projekte:
+      title: "<dark_aqua>Projects <gray>(<dark_aqua>6<gray>)"
+hologram:
+  spawn: "<b><gradient:#3FFDF6:#CA4FE8>monoton Game-Server</gradient></b>"
+  spawn2: "<gray>Welcome!</gray>"
+  points: "<gray><b>Points"
+tab:
+  scoreboard:
+    rank: "<gray>Your rank"
+    points: "<gray>Points"
+    position: "<gray>Position"
